@@ -47,6 +47,11 @@ python examples/demo.py
 | tracker | velocity of a crossing target recovered to 0.6 m/s |
 | clustering | nearby points merge, distant ones do not |
 
+The same checks (all except tracker and clustering) are implemented again, independently, in base MATLAB with no
+toolboxes: [matlab/check_fmcw.m](matlab/check_fmcw.m) (`cd matlab; check_fmcw`), run by CI as a second job.
+Local MATLAB run: 12 m / -4 m/s / 0 deg read as 11.91 m / -4.06 m/s / 0.0 deg; 12 m/s aliases to -4.31 m/s
+(expected -4.22, one velocity cell); CFAR false-alarm rate 1.01e-3 for nominal 1e-3.
+
 ## Limits
 
 Point targets in free space, no multipath, clutter or antenna pattern; angle from an FFT, not a super-resolution method.
