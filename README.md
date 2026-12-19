@@ -1,6 +1,6 @@
 # FMCW radar pipeline
 
-[![tests](https://github.com/VedaMahi321/fmcw-radar-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/VedaMahi321/fmcw-radar-pipeline/actions/workflows/tests.yml)
+[![tests](https://github.com/VedaMahi321/fmcw-radar-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/VedaMahi321/fmcw-radar-pipeline/actions/workflows/tests.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416836.svg)](https://doi.org/10.5281/zenodo.25416836)
 
 A 77 GHz TDM-MIMO FMCW radar signal chain, simulated end to end in Python:
 targets in, tracked objects out. Every stage is checked against known truth.
